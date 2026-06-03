@@ -1,0 +1,73 @@
+h1{
+    color:rgb(224, 115, 43);
+    font-size: 30px;
+    text-align: center;
+}
+
+li{
+    color:rgb(255, 178, 127);
+    font-size: 20px;
+    text-align:left;
+}
+
+p{
+    color:rgb(216, 99, 20);
+    font-size: 20px;
+    text-align: left
+}
+
+#Welcome{
+    color:rgb(232, 97, 0);
+    font-size: 20px;
+    text-align: left;
+    font-style: italic;
+}
+
+.Intro{
+    color:rgb(252, 141, 5);
+    font-size: 20px;
+    text-align: left;
+    font-style: italic;
+}
+
+a{
+    color:rgb(127, 255, 253);
+    font-size: 20px;
+    text-align: left;
+}
+
+.link{
+    color:rgb(29, 163, 220);
+    font-size: 20px;
+    text-align: left;
+}
+
+.comments{
+    color:rgb(255, 127, 0);
+    font-size: 20px;
+    text-align: left;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(255, 127, 80);
+}
+
+ul li {
+    float: left;
+}
+
+ul li a{
+    display : block;
+    color :aliceblue;
+    text-align: center;
+    padding : 14px 16px;
+    text-decoration : none;
+}
+
+ul li a:hover{
+    background-color: rgb(0, 0, 0);
+}
